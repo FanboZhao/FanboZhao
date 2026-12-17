@@ -4,8 +4,8 @@ I’m an AI undergraduate at Fudan University. How does a fruit fly find a flowe
 
 ### Selected work
 
-**[FlyNeuro](https://github.com/FanboZhao/flyneuro)** · [Run the simulation ↗](https://zhaofanbo.com/flyneuro/)  
-Follow a simulated fruit fly through the trees and switch between its view of the world, odor cues and neural activity.
+**[Knowledge Skill](https://github.com/FanboZhao/knowledge-skill)** · [Explore the sample notebook ↗](https://github.com/FanboZhao/knowledge-skill/blob/main/examples/Home.md)  
+Ask Codex to save your own words in local Markdown notes, then trace how an idea changes across projects.
 
 **[ConnectomeFlight](https://github.com/FanboZhao/ConnectomeFlight-Web)** · [Watch a replay ↗](https://zhaofanbo.com/ConnectomeFlight-Web/)  
 Step through recorded flights to see how sensory inputs and movement change together.

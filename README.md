@@ -1,16 +1,17 @@
-## Fanbo Zhao · 赵凡博
+[![Fanbo Zhao · 赵凡博 — Bio-inspired AI and navigation, Fudan University](https://raw.githubusercontent.com/FanboZhao/FanboZhao.github.io/main/og.png)](https://zhaofanbo.com/)
 
-I’m an AI undergraduate at Fudan University. How does a fruit fly find a flower in a forest? I build simulations and visualization tools to explore how sensory cues guide movement.
+<p align="center">
+  <a href="https://zhaofanbo.com/">中文主页</a> &nbsp;·&nbsp;
+  <a href="https://zhaofanbo.com/en/">English</a> &nbsp;·&nbsp;
+  <a href="mailto:zhaofanbo618@gmail.com">Email</a>
+</p>
 
-### Selected work
+### How does a fruit fly find a flower in a forest?
 
-**[Knowledge Skill](https://github.com/FanboZhao/knowledge-skill)** · [Explore the sample notebook ↗](https://github.com/FanboZhao/knowledge-skill/blob/main/examples/Home.md)  
-Ask Codex to save your own words in local Markdown notes, then trace how an idea changes across projects.
+I’m Fanbo Zhao (赵凡博). I use simulations to study how sight and smell guide a fly’s next turn.
 
-**[ConnectomeFlight](https://github.com/FanboZhao/ConnectomeFlight-Web)** · [Watch a replay ↗](https://zhaofanbo.com/ConnectomeFlight-Web/)  
-Step through recorded flights to see how sensory inputs and movement change together.
+**[ConnectomeFlight](https://github.com/FanboZhao/ConnectomeFlight-Web)** · Follow a simulated flight [frame by frame](https://zhaofanbo.com/ConnectomeFlight-Web/?task=D4&scene=2&frame=220).
 
-**[Petit Love · 偏爱来信](https://github.com/FanboZhao/petit-love-miniprogram)** · [Try both roles ↗](https://zhaofanbo.com/petit-love-miniprogram/)  
-A WeChat Mini Program for two. Turn a wish into a little order, then switch sides to write a reply.
+**[Knowledge Skill](https://github.com/FanboZhao/knowledge-skill)** · See how Codex [connects ideas](https://zhaofanbo.com/knowledge-skill/#story) across local Markdown notes.
 
-[Website](https://zhaofanbo.com/en/) · [中文主页](https://zhaofanbo.com/) · [Email](mailto:zhaofanbo618@gmail.com)
+**[Petit Love · 偏爱来信](https://github.com/FanboZhao/petit-love-miniprogram)** · A wish shop for two on WeChat. [Send a wish and reply](https://zhaofanbo.com/petit-love-miniprogram/).

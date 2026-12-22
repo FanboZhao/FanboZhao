@@ -14,4 +14,4 @@ I’m Fanbo Zhao (赵凡博). I use simulations to study how sight and smell gui
 
 **[Knowledge Skill](https://github.com/FanboZhao/knowledge-skill)** · See how Codex [connects ideas](https://zhaofanbo.com/knowledge-skill/#story) across local Markdown notes.
 
-**[Petit Love · 偏爱来信](https://github.com/FanboZhao/petit-love-miniprogram)** · A wish shop for two on WeChat. [Send a wish and reply](https://zhaofanbo.com/petit-love-miniprogram/).
+**[Petit Love · 偏爱来信](https://github.com/FanboZhao/PetitLove-Public)** · A wish shop for two on WeChat. [Send a wish and reply](https://zhaofanbo.com/PetitLove-Public/).
